@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.27">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -11,15 +11,21 @@
 <meta name="author" content="Alli N Cramer">
 <meta name="author" content="Jiwei Li">
 <meta name="author" content="Laura Larocca">
-<meta name="dcterms.date" content="2026-11-23">
+<meta name="dcterms.date" content="2026-12-02">
 <meta name="keywords" content="Glacier Mass Balance, Accumulation Area Ratio, Landsat, Remote Sensing, Machine Learning, Landcover Classification, AGU 2026">
 
 <title>Quantifying Climate Disequilibrium and Committed Retreat of Greenland’s Peripheral Glaciers Using Landsat-Derived Accumulation Area Ratios – AGU 2026 Poster Supplemental</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -31,7 +37,6 @@ ul.task-list li input[type="checkbox"] {
 div.csl-bib-body { }
 div.csl-entry {
   clear: both;
-  margin-bottom: 0em;
 }
 .hanging-indent div.csl-entry {
   margin-left:2em;
@@ -58,15 +63,15 @@ div.csl-indent {
 <meta name="quarto:offset" content="./">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-1d4f84655f446305ac42a8f1abcf7405.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-a6a05b1b2102f945b88883040b72b6b3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -102,7 +107,7 @@ div.csl-indent {
 </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -133,7 +138,7 @@ window.Quarto = {
 
 </head>
 
-<body class="quarto-light">
+<body class="quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
 <!-- content -->
@@ -141,7 +146,7 @@ window.Quarto = {
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
@@ -158,7 +163,7 @@ window.Quarto = {
 <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="index.docx"><i class="bi bi-file-word"></i>MS Word</a></li><li><a href="index.pdf"><i class="bi bi-file-pdf"></i>PDF (agu)</a></li></ul></div></nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -172,7 +177,7 @@ window.Quarto = {
   <div class="quarto-title-meta-heading">Affiliations</div>
   
     <div class="quarto-title-meta-contents">
-    <p class="author">Travis Zalesky <a href="mailto:tzalesky@asu.edu" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0009-0006-0181-3099" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
+    <p class="author">Travis Zalesky <a href="mailto:tzalesky@asu.edu" class="quarto-title-author-email"><i class="bi bi-envelope"></i></a> <a href="https://orcid.org/0009-0006-0181-3099" class="quarto-title-author-orcid" aria-label="ORCID profile for Travis Zalesky"> <img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
   </div>
   <div class="quarto-title-meta-contents">
         <p class="affiliation">
@@ -219,7 +224,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">November 23, 2026</p>
+      <p class="date">December 2, 2026</p>
     </div>
   </div>
   
@@ -552,7 +557,7 @@ Figure&nbsp;9: Sensitivity of committed area loss to a range of plausible equili
 </section>
 <section id="review-of-yang-et-al.-aar0-estimates" class="level4" data-number="1.5.2">
 <h4 data-number="1.5.2" class="anchored" data-anchor-id="review-of-yang-et-al.-aar0-estimates"><span class="header-section-number">1.5.2</span> Review of Yang et al.&nbsp;AAR<sub>0</sub> Estimates</h4>
-<p>An alternative and recently published approach to AAR<sub>0</sub> estimates offered by <span class="citation" data-cites="Kern_László_2010">Kern and László (<a href="#ref-Kern_László_2010" role="doc-biblioref">2010</a>)</span> is the glacier-specific AAR<sub>0</sub> values published by <span class="citation" data-cites="Yang_Mackintosh_2026">Yang et al. (<a href="#ref-Yang_Mackintosh_2026" role="doc-biblioref">2026</a>)</span>. While the <span class="citation" data-cites="Yang_Mackintosh_2026">Yang et al. (<a href="#ref-Yang_Mackintosh_2026" role="doc-biblioref">2026</a>)</span> data is laudible, and one of the only glacier-specific AAR<sub>0</sub> datasets available, it may not be well suited for use in Greenland. While we initially favored the <span class="citation" data-cites="Yang_Mackintosh_2026">Yang et al. (<a href="#ref-Yang_Mackintosh_2026" role="doc-biblioref">2026</a>)</span> estimates, the resultant <span class="math inline">\(\alpha\)</span> and <span class="math inline">\(\Delta\)</span>A calculations did not pass scruitany. The cumulative Greenland <span class="math inline">\(\Delta\)</span>A utilizing the Yang et al.&nbsp;data was a positive glacier area change of ~3,000 km<sup>2</sup>, with many glaciers showing <span class="math inline">\(\alpha\)</span> values &gt; 1. Upon further investigation, we found that our <span class="math inline">\(\overline{AAR}\)</span> classification and calculation methods were accurate, the <span class="math inline">\(\alpha\)</span> &gt; 1 calculations were largely being driven by implausably small AAR<sub>0</sub> values. For example, consider this large glacier in the NW (RGI2000-v7.0-G-05-00250; <a href="#fig-glacier" class="quarto-xref">Figure&nbsp;10</a>). This glacier is the most extreme example of a positive <span class="math inline">\(\Delta\)</span>A in the dataset. With an <span class="math inline">\(\overline{AAR}\)</span> of 0.63 and a realized area loss of &lt; 2% from circa 2020 to 2025 this glacier appears to be relatively healthy. However, the <span class="citation" data-cites="Yang_Mackintosh_2026">Yang et al. (<a href="#ref-Yang_Mackintosh_2026" role="doc-biblioref">2026</a>)</span> data list the AAR<sub>0</sub> for this glacier as 0.45, a shockingly low estimate. In fact, of the top 10 most positive <span class="math inline">\(\Delta\)</span>A glaciers in our data (as calculated with the Yang et al.&nbsp;data), 7 of them have AAR<sub>0</sub> values &lt; 0.5 (the losest tested theoretical AAR<sub>0</sub> value in our sensitivity analysis). Global paleio-climate AAR<sub>0</sub> estimates are typically estimated as 0.58, therefore, values below 0.5 are quite low. Additionally, ice caps, as seen in our representative example, typically have larger AAR<sub>0</sub> values, relative to equivalent mountain glaciers <span class="citation" data-cites="Yang_Mackintosh_2026 Kern_László_2010">(<a href="#ref-Yang_Mackintosh_2026" role="doc-biblioref">Yang et al. 2026</a>; <a href="#ref-Kern_László_2010" role="doc-biblioref">Kern and László 2010</a>)</span>.</p>
+<p>An alternative and recently published approach to AAR<sub>0</sub> estimates offered by <span class="citation" data-cites="Kern_László_2010">Kern and László (<a href="#ref-Kern_László_2010" role="doc-biblioref">2010</a>)</span> is the glacier-specific AAR<sub>0</sub> values published by <span class="citation" data-cites="Yang_Mackintosh_2026">Yang et al. (<a href="#ref-Yang_Mackintosh_2026" role="doc-biblioref">2026</a>)</span>. While the <span class="citation" data-cites="Yang_Mackintosh_2026">Yang et al. (<a href="#ref-Yang_Mackintosh_2026" role="doc-biblioref">2026</a>)</span> data is laudible, and one of the only glacier-specific AAR<sub>0</sub> datasets available, it may not be well suited for use in Greenland. While we initially favored the <span class="citation" data-cites="Yang_Mackintosh_2026">Yang et al. (<a href="#ref-Yang_Mackintosh_2026" role="doc-biblioref">2026</a>)</span> estimates, the resultant <span class="math inline">\(\alpha\)</span> and <span class="math inline">\(\Delta\)</span>A calculations did not pass scruitany. The cumulative Greenland <span class="math inline">\(\Delta\)</span>A utilizing the Yang et al.&nbsp;data was a positive glacier area change of ~3,000 km<sup>2</sup>, with many glaciers showing <span class="math inline">\(\alpha\)</span> values &gt; 1. Upon further investigation, we found that our <span class="math inline">\(\overline{AAR}\)</span> classification and calculation methods were accurate, the <span class="math inline">\(\alpha\)</span> &gt; 1 calculations were largely being driven by implausably small AAR<sub>0</sub> values. For example, consider this large glacier in the NW (RGI2000-v7.0-G-05-00250; <a href="#fig-glacier" class="quarto-xref">Figure&nbsp;10</a>). This glacier is the most extreme example of a positive <span class="math inline">\(\Delta\)</span>A in the dataset. With an <span class="math inline">\(\overline{AAR}\)</span> of 0.63 and a realized area loss of &lt; 2% from circa 2020 to 2025 this glacier appears to be relatively healthy. However, the <span class="citation" data-cites="Yang_Mackintosh_2026">Yang et al. (<a href="#ref-Yang_Mackintosh_2026" role="doc-biblioref">2026</a>)</span> data list the AAR<sub>0</sub> for this glacier as 0.45, a shockingly low estimate. In fact, of the top 10 most positive <span class="math inline">\(\Delta\)</span>A glaciers in our data (as calculated with the Yang et al.&nbsp;data), 7 of them have AAR<sub>0</sub> values &lt; 0.5 (the lowest tested theoretical AAR<sub>0</sub> value in our sensitivity analysis). Global paleio-climate AAR<sub>0</sub> estimates are typically estimated as 0.58, therefore, values below 0.5 are quite low. Additionally, ice caps, as seen in our representative example, typically have larger AAR<sub>0</sub> values, relative to equivalent mountain glaciers <span class="citation" data-cites="Yang_Mackintosh_2026 Kern_László_2010">(<a href="#ref-Yang_Mackintosh_2026" role="doc-biblioref">Yang et al. 2026</a>; <a href="#ref-Kern_László_2010" role="doc-biblioref">Kern and László 2010</a>)</span>.</p>
 <div id="fig-glacier" class="quarto-float quarto-figure quarto-figure-center anchored" alt="A large glacier, part of a ice cap (a.k.a. a glacier complex)">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-glacier-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -569,18 +574,18 @@ Figure&nbsp;10: Glacier RGI2000-v7.0-G-05-00250, 07/16/2022, located in the NW, 
 </section>
 <section id="references" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="references">References</h2>
-<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
 <div id="ref-Aberle_Enderlin_2025" class="csl-entry" role="listitem">
-Aberle, R., E. Enderlin, S. O’Neel, C. Florentine, L. Sass, A. Dickson, H.-P. Marshall, and A. Flores. 2025. <span>“Automated Snow Cover Detection on Mountain Glaciers Using Spaceborne Imagery and Machine Learning.”</span> <em>The Cryosphere</em> 19 (4): 1675–93. <a href="https://doi.org/10.5194/tc-19-1675-2025">https://doi.org/10.5194/tc-19-1675-2025</a>.
+Aberle, R., E. Enderlin, S. O’Neel, et al. 2025. <span>“Automated Snow Cover Detection on Mountain Glaciers Using Spaceborne Imagery and Machine Learning.”</span> <em>The Cryosphere</em> 19 (4): 1675–93. <a href="https://doi.org/10.5194/tc-19-1675-2025">https://doi.org/10.5194/tc-19-1675-2025</a>.
 </div>
 <div id="ref-data.table_2026" class="csl-entry" role="listitem">
-Barrett, Tyson, Matt Dowle, Arun Srinivasan, Jan Gorecki, Michael Chirico, Toby Hocking, Benjamin Schwendinger, and Ivan Krylov. 2026. <em>Data.table: Extension of ‘Data.frame‘</em>. <a href="https://r-datatable.com">https://r-datatable.com</a>.
+Barrett, Tyson, Matt Dowle, Arun Srinivasan, et al. 2026. <em>Data.table: Extension of ‘Data.frame‘</em>. <a href="https://r-datatable.com">https://r-datatable.com</a>.
 </div>
 <div id="ref-Box_Hubbard_2022" class="csl-entry" role="listitem">
-Box, Jason E., Alun Hubbard, David B. Bahr, William T. Colgan, Xavier Fettweis, Kenneth D. Mankoff, Adrien Wehrlé, et al. 2022. <span>“Greenland Ice Sheet Climate Disequilibrium and Committed Sea-Level Rise.”</span> <em>Nature Climate Change</em> 12 (9): 808–13. <a href="https://doi.org/10.1038/s41558-022-01441-2">https://doi.org/10.1038/s41558-022-01441-2</a>.
+Box, Jason E., Alun Hubbard, David B. Bahr, et al. 2022. <span>“Greenland Ice Sheet Climate Disequilibrium and Committed Sea-Level Rise.”</span> <em>Nature Climate Change</em> 12 (9): 808–13. <a href="https://doi.org/10.1038/s41558-022-01441-2">https://doi.org/10.1038/s41558-022-01441-2</a>.
 </div>
 <div id="ref-HPC_2023" class="csl-entry" role="listitem">
-Jennewein, Douglas M., Johnathan Lee, Chris Kurtz, William Dizon, Ian Shaeffer, Alan Chapman, Alejandro Chiquete, et al. 2023. <span>“The Sol Supercomputer at Arizona State University.”</span> In <em>Practice and Experience in Advanced Research Computing 2023: Computing for the Common Good</em>, 296–301. PEARC ’23. New York, NY, USA: Association for Computing Machinery. <a href="https://doi.org/10.1145/3569951.3597573">https://doi.org/10.1145/3569951.3597573</a>.
+Jennewein, Douglas M., Johnathan Lee, Chris Kurtz, et al. 2023. <span>“The Sol Supercomputer at Arizona State University.”</span> <em>Practice and Experience in Advanced Research Computing 2023: Computing for the Common Good</em> (New York, NY, USA), PEARC ’23, 296–301. <a href="https://doi.org/10.1145/3569951.3597573">https://doi.org/10.1145/3569951.3597573</a>.
 </div>
 <div id="ref-Kern_László_2010" class="csl-entry" role="listitem">
 Kern, Zoltán, and Péter László. 2010. <span>“Size Specific Steady-State Accumulation-Area Ratio: An Improvement for Equilibrium-Line Estimation of Small Palaeoglaciers.”</span> <em>Special Theme: Case Studies of Neodymium Isotopes in Paleoceanography</em> 29 (19): 2781–87. <a href="https://doi.org/10.1016/j.quascirev.2010.06.033">https://doi.org/10.1016/j.quascirev.2010.06.033</a>.
@@ -595,13 +600,13 @@ Moussavi, Mahsa, Allen Pope, Anna Ruth W. Halberstadt, Luke D. Trusel, Leanne Ci
 Pebesma, Edzer. 2018. <span>“The r Journal: Simple Features for r: Standardized Support for Spatial Vector Data.”</span> <em>The R Journal</em> 10: 439–46. <a href="https://doi.org/10.32614/RJ-2018-009">https://doi.org/10.32614/RJ-2018-009</a>.
 </div>
 <div id="ref-R_2021" class="csl-entry" role="listitem">
-R Core Team. 2021. <em>R: A Language and Environment for Statistical Computing</em>. Vienna, Austria: R Foundation for Statistical Computing. <a href="https://www.R-project.org/">https://www.R-project.org/</a>.
+R Core Team. 2021. <em>R: A Language and Environment for Statistical Computing</em>. R Foundation for Statistical Computing. <a href="https://www.R-project.org/">https://www.R-project.org/</a>.
 </div>
 <div id="ref-RGI_2023" class="csl-entry" role="listitem">
-RGI Consortium. 2023. <span>“Randolph Glacier Inventory - a Dataset of Global Glacier Outlines, Version 7.”</span> NASA National Snow; Ice Data Center Distributed Active Archive Center. <a href="https://doi.org/10.5067/F6JMOVY5NAVZ">https://doi.org/10.5067/F6JMOVY5NAVZ</a>.
+RGI Consortium. 2023. <em>Randolph Glacier Inventory - a Dataset of Global Glacier Outlines, Version 7</em>. NASA National Snow; Ice Data Center Distributed Active Archive Center. <a href="https://doi.org/10.5067/F6JMOVY5NAVZ">https://doi.org/10.5067/F6JMOVY5NAVZ</a>.
 </div>
 <div id="ref-Yang_Mackintosh_2026" class="csl-entry" role="listitem">
-Yang, Weilin, Andrew N. Mackintosh, Emma-Louise Cooper, Yingkui Li, Richard S. Jones, Wenchao Chu, and Levan G. Tielidze. 2026. <span>“Global Estimates of Glacier Equilibrium-Line Altitude Ratios for Enhanced Paleoclimate Reconstructions.”</span> <em>Communications Earth &amp; Environment</em>, March. <a href="https://doi.org/10.1038/s43247-026-03391-5">https://doi.org/10.1038/s43247-026-03391-5</a>.
+Yang, Weilin, Andrew N. Mackintosh, Emma-Louise Cooper, et al. 2026. <span>“Global Estimates of Glacier Equilibrium-Line Altitude Ratios for Enhanced Paleoclimate Reconstructions.”</span> <em>Communications Earth &amp; Environment</em>, ahead of print, March. <a href="https://doi.org/10.1038/s43247-026-03391-5">https://doi.org/10.1038/s43247-026-03391-5</a>.
 </div>
 </div>
 
@@ -687,7 +692,8 @@ Yang, Weilin, Andrew N. Mackintosh, Emma-Louise Cooper, Yingkui Li, Richard S. J
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -696,8 +702,69 @@ Yang, Weilin, Andrew N. Mackintosh, Emma-Louise Cooper, Yingkui Li, Richard S. J
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -711,6 +778,7 @@ Yang, Weilin, Andrew N. Mackintosh, Emma-Louise Cooper, Yingkui Li, Richard S. J
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -873,44 +941,54 @@ Yang, Weilin, Andrew N. Mackintosh, Emma-Louise Cooper, Yingkui Li, Richard S. J
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1008,6 +1086,9 @@ Yang, Weilin, Andrew N. Mackintosh, Emma-Louise Cooper, Yingkui Li, Richard S. J
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 
